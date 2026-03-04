@@ -69,6 +69,8 @@ footer {
   justify-content: center;
   padding: 96px 192px;
   margin: 0px 96px 48px 48px;
+  white-space: nowrap;
+  max-width: 100px;
 }
 
 .section1 button {
@@ -138,14 +140,34 @@ footer {
 
 .rand {
   background-color: white;
+  text-align: left;
+}
+
+.container {
   display: flex;
+  justify-content: center;
+  gap: 52px;
+}
+
+.info {
+  max-width: 160px;
+  justify-content: center;
+  margin-bottom: 72px;
 }
 
 .cuad {
-  display: flex;
-  width: 100px;
-  height: 100px;
+  width: 160px;
+  height: 160px;
   background-color: white;
   border: solid 2px #3882f6;
   border-radius: 8px;
 }
+
+.title {
+  padding-top: 36px;
+  margin: 36px;
+  font-size: 36px;
+  font-weight: 900;
+  text-align: center;
+}
+
